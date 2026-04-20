@@ -10,7 +10,7 @@ class ProductRepository {
       final response = await _apiService.getProductRaw(id);
 
       if (response.statusCode == 200) {
-        // Vì API trả về 1 Object JSON (bắt đầu bằng ngoặc nhọn {}) nên ta parse thẳng
+       
         Map<String, dynamic> data = jsonDecode(response.body);
         return ProductModel.fromJson(data);
       } else {
